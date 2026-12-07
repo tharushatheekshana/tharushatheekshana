@@ -1,9 +1,9 @@
 <!-- Hero Banner -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1a1b27,50:2e3b6e,100:70a5fd&amp;height=210&amp;section=header&amp;text=Tharusha%20Theekshana&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Full-Stack%20Developer%20%7C%20CIS%20Undergraduate%20at%20SUSL&amp;descAlignY=57&amp;descSize=16&amp;animation=fadeIn"
+    src="./tharushatheekshana/hero.svg"
     width="100%"
-    alt="Tharusha Theekshana - Full-Stack Developer and Computing and Information Systems Undergraduate"
+    alt="Tharusha Theekshana - Animated Full-Stack Developer and Computing and Information Systems Undergraduate Hero Banner"
   />
 </div>
 

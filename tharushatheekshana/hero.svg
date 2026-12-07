@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Tharusha Theekshana - Full-Stack Developer</title>
+  <desc id="heroDesc">Animated Tokyo Night developer portfolio hero banner for Tharusha Theekshana, Full-Stack Developer and BSc (Hons) Computing and Information Systems Undergraduate at Sabaragamuwa University of Sri Lanka.</desc>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="20" ry="20" />
+    </clipPath>
+
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#131726" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+
+    <!-- Animated outer border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.55" />
+      <animate attributeName="x1" values="0%;100%;0%" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;0%;100%" dur="10s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Animated aurora orbs -->
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.46" />
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.36" />
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Sweeping ambient light sheen -->
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0" />
+      <stop offset="50%" stop-color="#70a5fd" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Animated flowing title gradient -->
+    <linearGradient id="titleShimmer" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="22%" stop-color="#e2eeff" />
+      <stop offset="38%" stop-color="#70a5fd" />
+      <stop offset="52%" stop-color="#bf91f3" />
+      <stop offset="66%" stop-color="#38bdae" />
+      <stop offset="82%" stop-color="#e2eeff" />
+      <stop offset="100%" stop-color="#ffffff" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="7.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%;100%" dur="7.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Accent divider gradient -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0" />
+      <stop offset="22%" stop-color="#38bdae" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#70a5fd" stop-opacity="1" />
+      <stop offset="78%" stop-color="#bf91f3" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Wave gradients -->
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.25" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#70a5fd" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0.18" />
+    </linearGradient>
+
+    <!-- Circuit beam gradients -->
+    <linearGradient id="beamBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#70a5fd" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.9" />
+    </linearGradient>
+
+    <linearGradient id="beamViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="1" />
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Crisp subtle glow for beams & stars -->
+    <filter id="beamGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Razor-sharp subtle halo for title -->
+    <filter id="titleGlow" x="-15%" y="-25%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#70a5fd" flood-opacity="0.32" />
+    </filter>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#70a5fd" stroke-width="0.7" stroke-opacity="0.075" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title-text {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 60px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+    .subtitle-text {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 500;
+      fill: #cbd5e1;
+      letter-spacing: 0.3px;
+    }
+    .pill-text {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      fill: #a9b1d6;
+      letter-spacing: 1.5px;
+    }
+    .term-text {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+    }
+    .bracket {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 44px;
+      font-weight: 300;
+      opacity: 0.55;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes floatSlowReverse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(7px); }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .float-left {
+      animation: floatSlow 4.2s ease-in-out infinite;
+    }
+    .float-right {
+      animation: floatSlowReverse 4.2s ease-in-out infinite;
+    }
+    .cursor {
+      animation: blinkCursor 1s steps(1, end) infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)" />
+
+    <!-- Subtle engineering grid -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#techGrid)" />
+
+    <!-- Sweeping ambient light beam across card -->
+    <rect x="-320" y="0" width="320" height="320" fill="url(#sheenGrad)" transform="skewX(-18)">
+      <animate attributeName="x" values="-360;1520" dur="8.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Animated Aurora Orbs -->
+    <circle cx="240" cy="85" r="245" fill="url(#orbBlue)">
+      <animate attributeName="cx" values="190;340;190" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="75;135;75" dur="9.5s" repeatCount="indefinite" />
+      <animate attributeName="r" values="220;270;220" dur="11s" repeatCount="indefinite" />
+    </circle>
+
+    <circle cx="960" cy="100" r="255" fill="url(#orbViolet)">
+      <animate attributeName="cx" values="1010;850;1010" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="85;145;85" dur="10.5s" repeatCount="indefinite" />
+      <animate attributeName="r" values="230;280;230" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <circle cx="600" cy="280" r="220" fill="url(#orbTeal)">
+      <animate attributeName="cx" values="490;710;490" dur="13s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Orbiting geometric wireframe accents in corners -->
+    <g transform="translate(112, 112)" opacity="0.26">
+      <circle cx="0" cy="0" r="70" fill="none" stroke="#70a5fd" stroke-width="1.1" stroke-dasharray="7 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#38bdae" stroke-width="1.1" stroke-dasharray="4 9">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="19s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="70" cy="0" r="2.8" fill="#70a5fd">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <g transform="translate(1088, 112)" opacity="0.26">
+      <circle cx="0" cy="0" r="70" fill="none" stroke="#bf91f3" stroke-width="1.1" stroke-dasharray="7 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="30s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#70a5fd" stroke-width="1.1" stroke-dasharray="4 9">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="20s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="70" cy="0" r="2.8" fill="#bf91f3">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="15s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Animated Circuit Traces (Left Flank) -->
+    <path d="M 0 88 L 90 88 L 125 122 L 198 122" fill="none" stroke="#70a5fd" stroke-width="1.2" stroke-opacity="0.2" />
+    <path d="M 0 88 L 90 88 L 125 122 L 198 122" fill="none" stroke="url(#beamBlue)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="55 245" filter="url(#beamGlow)">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="3.4s" repeatCount="indefinite" />
+    </path>
+    <circle cx="198" cy="122" r="3.2" fill="#38bdae" filter="url(#beamGlow)">
+      <animate attributeName="r" values="2.5;4.8;2.5" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+
+    <path d="M 0 214 L 106 214 L 140 180 L 214 180" fill="none" stroke="#bf91f3" stroke-width="1.2" stroke-opacity="0.2" />
+    <path d="M 0 214 L 106 214 L 140 180 L 214 180" fill="none" stroke="url(#beamViolet)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="52 260" filter="url(#beamGlow)">
+      <animate attributeName="stroke-dashoffset" from="312" to="0" dur="4.0s" begin="0.8s" repeatCount="indefinite" />
+    </path>
+    <circle cx="214" cy="180" r="3.2" fill="#bf91f3" filter="url(#beamGlow)">
+      <animate attributeName="r" values="2.5;4.5;2.5" dur="2.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated Circuit Traces (Right Flank) -->
+    <path d="M 1200 88 L 1110 88 L 1075 122 L 1002 122" fill="none" stroke="#bf91f3" stroke-width="1.2" stroke-opacity="0.2" />
+    <path d="M 1200 88 L 1110 88 L 1075 122 L 1002 122" fill="none" stroke="url(#beamViolet)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="55 245" filter="url(#beamGlow)">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="3.6s" begin="0.4s" repeatCount="indefinite" />
+    </path>
+    <circle cx="1002" cy="122" r="3.2" fill="#bf91f3" filter="url(#beamGlow)">
+      <animate attributeName="r" values="2.5;4.8;2.5" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+
+    <path d="M 1200 214 L 1094 214 L 1060 180 L 986 180" fill="none" stroke="#38bdae" stroke-width="1.2" stroke-opacity="0.2" />
+    <path d="M 1200 214 L 1094 214 L 1060 180 L 986 180" fill="none" stroke="url(#beamBlue)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="52 260" filter="url(#beamGlow)">
+      <animate attributeName="stroke-dashoffset" from="312" to="0" dur="3.9s" begin="1.4s" repeatCount="indefinite" />
+    </path>
+    <circle cx="986" cy="180" r="3.2" fill="#38bdae" filter="url(#beamGlow)">
+      <animate attributeName="r" values="2.5;4.5;2.5" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Rising Floating Luminous Micro-Sparks & Twinkling Stars -->
+    <g>
+      <circle cx="170" cy="52" r="1.8" fill="#e0edff">
+        <animate attributeName="opacity" values="0.15;1;0.15" dur="3.0s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="320" cy="62" r="1.5" fill="#70a5fd">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.6s" begin="0.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="882" cy="56" r="1.7" fill="#bf91f3">
+        <animate attributeName="opacity" values="0.15;1;0.15" dur="3.3s" begin="1.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1028" cy="48" r="1.9" fill="#e0edff">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.9s" begin="0.3s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Gently rising particles from bottom aurora -->
+      <circle cx="165" cy="295" r="2" fill="#38bdae">
+        <animate attributeName="cy" values="305;220" dur="6.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="285" cy="295" r="1.8" fill="#70a5fd">
+        <animate attributeName="cy" values="305;215" dur="7.4s" begin="1.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.8;0" dur="7.4s" begin="1.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="915" cy="295" r="2" fill="#bf91f3">
+        <animate attributeName="cy" values="305;218" dur="6.8s" begin="0.9s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.8s" begin="0.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1035" cy="295" r="1.8" fill="#38bdae">
+        <animate attributeName="cy" values="305;225" dur="7.0s" begin="2.3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.8;0" dur="7.0s" begin="2.3s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Flowing Animated Bottom Waves -->
+    <path fill="url(#waveGrad1)">
+      <animate
+        attributeName="d"
+        dur="11s"
+        repeatCount="indefinite"
+        values="
+          M 0 278 Q 200 246 400 272 T 800 266 T 1200 276 L 1200 320 L 0 320 Z;
+          M 0 266 Q 220 296 420 262 T 820 284 T 1200 262 L 1200 320 L 0 320 Z;
+          M 0 284 Q 180 254 380 284 T 780 256 T 1200 282 L 1200 320 L 0 320 Z;
+          M 0 278 Q 200 246 400 272 T 800 266 T 1200 276 L 1200 320 L 0 320 Z"
+      />
+    </path>
+
+    <path fill="url(#waveGrad2)">
+      <animate
+        attributeName="d"
+        dur="15s"
+        repeatCount="indefinite"
+        values="
+          M 0 292 Q 240 262 480 288 T 960 272 T 1200 290 L 1200 320 L 0 320 Z;
+          M 0 274 Q 260 304 520 272 T 980 298 T 1200 276 L 1200 320 L 0 320 Z;
+          M 0 292 Q 240 262 480 288 T 960 272 T 1200 290 L 1200 320 L 0 320 Z"
+      />
+    </path>
+
+    <!-- Status Badge Pill -->
+    <g transform="translate(600, 56)">
+      <rect x="-176" y="-15" width="352" height="30" rx="15" fill="#141928" fill-opacity="0.9" stroke="#70a5fd" stroke-opacity="0.38" stroke-width="1" />
+      <!-- Pulsing live radar dot -->
+      <circle cx="-154" cy="0" r="4" fill="#38bdae" />
+      <circle cx="-154" cy="0" r="4" fill="none" stroke="#38bdae" stroke-width="1.6">
+        <animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.95;0" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="10" y="4" text-anchor="middle" class="pill-text">OPEN TO COLLABORATIONS  •  SRI LANKA</text>
+    </g>
+
+    <!-- Symmetrical Floating Code Brackets flanking Hero Title -->
+    <g class="float-left">
+      <text x="242" y="152" text-anchor="middle" class="bracket" fill="#70a5fd">&lt;</text>
+    </g>
+    <g class="float-right">
+      <text x="962" y="152" text-anchor="middle" class="bracket" fill="#bf91f3">/&gt;</text>
+    </g>
+
+    <!-- Main Hero Name with Animated Shimmer Gradient (Crisp Drop Halo) -->
+    <text x="600" y="150" text-anchor="middle" class="title-text" fill="url(#titleShimmer)" filter="url(#titleGlow)">Tharusha Theekshana</text>
+
+    <!-- Glowing Animated Accent Underline with Gliding Starlight Flare -->
+    <rect x="335" y="172" width="530" height="2.5" rx="1.25" fill="url(#accentLine)" />
+    <circle cx="350" cy="173.25" r="3.8" fill="#ffffff" filter="url(#beamGlow)">
+      <animate attributeName="cx" values="350;850;350" dur="4.6s" repeatCount="indefinite" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" calcMode="spline" />
+      <animate attributeName="opacity" values="0.3;1;0.3;1;0.3" dur="4.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtitle -->
+    <text x="600" y="208" text-anchor="middle" class="subtitle-text">Full-Stack Developer  •  BSc (Hons) CIS Undergraduate at SUSL</text>
+
+    <!-- Minimalist Animated Terminal Prompt -->
+    <g transform="translate(600, 250)">
+      <rect x="-252" y="-16" width="504" height="32" rx="8" fill="#0d1117" fill-opacity="0.82" stroke="#292e42" stroke-width="1" />
+      <!-- Subtle window dots -->
+      <circle cx="-234" cy="0" r="3.2" fill="#70a5fd" opacity="0.8" />
+      <circle cx="-222" cy="0" r="3.2" fill="#bf91f3" opacity="0.8" />
+      <circle cx="-210" cy="0" r="3.2" fill="#38bdae" opacity="0.8" />
+      <text x="12" y="4.5" text-anchor="middle" class="term-text">
+        <tspan fill="#38bdae" font-weight="600">~/tharusha $</tspan><tspan fill="#c0caf5"> crafting modern web, mobile &amp; AI systems</tspan><tspan fill="#70a5fd" class="cursor"> ▌</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Crisp animated outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="19" ry="19" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
