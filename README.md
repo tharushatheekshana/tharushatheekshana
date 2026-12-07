@@ -207,87 +207,11 @@ I am a **BSc (Hons) in Computing and Information Systems** undergraduate at **Sa
 
 ---
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/SIEM">AegisSOC (SIEM)</a></h3>
-      <p><strong>AI-Powered SIEM Alert Triage &amp; Investigation Platform</strong></p>
-      <p>Autonomous security operations platform combining an agentic multi-step reasoning pipeline, real-time WebSocket telemetry, threat intelligence enrichment, MITRE ATT&amp;CK mapping, and human-in-the-loop SOAR playbooks.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Docker</code></p>
-      <p><a href="https://github.com/tharushatheekshana/SIEM">View Repository &rarr;</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/LumiTrack">LumiTrack</a></h3>
-      <p><strong>Civic Street Light Maintenance &amp; Inventory System</strong></p>
-      <p>Full-stack municipal web system built for <strong>Balangoda Urban Council</strong> to digitize street light pole ledgers, bulb warranties, electrical store stock, and QR-based resident fault reporting.</p>
-      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>MySQL</code></p>
-      <p><a href="https://github.com/tharushatheekshana/LumiTrack">View Repository &rarr;</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/salon-wow">Salon WOW</a></h3>
-      <p><strong>Modern Salon &amp; Bridal Booking Management Platform</strong></p>
-      <p>Full-stack appointment booking and studio management system for salons, barbershops, and bridal studios featuring an interactive multi-step booking wizard and dynamic staff time-slot scheduling.</p>
-      <p><code>PHP</code> <code>Laravel 13</code> <code>Livewire 4</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Docker</code></p>
-      <p><a href="https://github.com/tharushatheekshana/salon-wow">View Repository &rarr;</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/Community-Project">Smart Garment Tracking &amp; Gate Pass</a></h3>
-      <p><strong>IS5109 University Community Project (Group 14, SUSL)</strong></p>
-      <p>Inter-branch garment tracking and gate pass platform built with industry partner <strong>Trendy (SE Apparel Pvt Ltd)</strong>. Engineered the Dispatch Note &amp; HMAC-SHA256 Master QR Code Generation backend module alongside React Native mobile and web clients.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>React Native</code> <code>Expo</code> <code>PostgreSQL</code> <code>Docker</code></p>
-      <p><a href="https://github.com/tharushatheekshana/Community-Project">View Repository &rarr;</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/movie-updates-website">TMIDB — Movie &amp; TV Updates</a></h3>
-      <p><strong>Entertainment Discovery Web Application</strong></p>
-      <p>Responsive web app delivering up-to-date information on movies and TV series with smooth carousel browsing, clean search workflows, and live deployment on Vercel.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>Vite</code> <code>Axios</code> <code>Vercel</code></p>
-      <p>
-        <a href="https://github.com/tharushatheekshana/movie-updates-website">View Repository &rarr;</a>
-        &nbsp;&bull;&nbsp;
-        <a href="https://tmidb.vercel.app">Live Demo &rarr;</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tharushatheekshana/Student-Productivity-Tracker">Student Productivity Tracker</a></h3>
-      <p><strong>Offline Academic Motivation &amp; Task Desktop App</strong></p>
-      <p>Offline-first academic task and motivation tracker built for students, combining custom desktop UI components with lightweight local SQLite database persistence.</p>
-      <p><code>Java</code> <code>JavaFX</code> <code>Swing</code> <code>SQLite</code></p>
-      <p><a href="https://github.com/tharushatheekshana/Student-Productivity-Tracker">View Repository &rarr;</a></p>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>Explore More Repositories (Automation Bots, Mobile, POS &amp; Academic Tools)</strong></summary>
-
-  <br />
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **GPA Portal** | Student and admin academic GPA dashboard with visual charts and PDF export support | `React` `TypeScript` `Vite` `Supabase` `Recharts` | [Repo](https://github.com/tharushatheekshana/gpa-portal) |
-| **Garment Tracker Mobile** | Cross-platform mobile garment tracking app built with Expo Router and React Native | `React Native` `Expo` `TypeScript` | [Repo](https://github.com/tharushatheekshana/garment-tracker) |
-| **tg-sync-bot** | Hybrid Telegram bot & user client for channel joining, media downloading, and real-time sync | `Python` `Telethon` `Node.js` `Baileys` | [Repo](https://github.com/tharushatheekshana/tg-sync-bot) |
-| **TgRss** | Zero-dependency Python service bridging Helakuru Esana breaking news to Telegram and RSS 2.0 | `Python` `RSS 2.0` `Telegram API` | [Repo](https://github.com/tharushatheekshana/TgRss) |
-| **POS System (Full Stack)** | Point-of-Sale platform with Spring Boot REST API backend and React analytics frontend | `Java 21` `Spring Boot` `MySQL` `React` `Chakra UI` | [Frontend](https://github.com/tharushatheekshana/POS-System-Frontend) &bull; [Backend](https://github.com/tharushatheekshana/POS-System-Backend) |
-| **Hotel Management System** | Desktop hotel booking and operations management application | `Java` `SQL` | [Repo](https://github.com/tharushatheekshana/Hotel-Management-System) |
-| **EduSphere** | Collaborative university group web project deployed on Vercel | `React` `JavaScript` | [Repo](https://github.com/tharushatheekshana/EduSphere) &bull; [Demo](https://edu-sphere-eight.vercel.app/) |
-
-</details>
-
----
-
 ## Currently Working On
 
-- **Active Projects** — Refining [Student Productivity Tracker](https://github.com/tharushatheekshana/Student-Productivity-Tracker) (Java / JavaFX / SQLite) and [Salon WOW](https://github.com/tharushatheekshana/salon-wow) (Laravel 13 + Livewire 4), while iterating on mobile and civic workflows in [garment-tracker](https://github.com/tharushatheekshana/garment-tracker) and [LumiTrack](https://github.com/tharushatheekshana/LumiTrack).
-- **Technologies Exploring** — Modern full-stack TypeScript architectures (Next.js + Express + Prisma), React Native with Expo Router, FastAPI async services, and Dockerized multi-service deployments.
-- **Learning Goals** — Advancing through my BSc (Hons) in Computing & Information Systems at SUSL while strengthening backend system design, security automation patterns, and clean production engineering practices.
+- **Full-Stack Engineering** — Building responsive web applications with Next.js, React, TypeScript, Laravel, Node.js, and FastAPI.
+- **Mobile & Cross-Platform** — Exploring offline-first workflows and native integrations with Flutter and React Native (Expo).
+- **Learning Goals** — Advancing through my BSc (Hons) in Computing & Information Systems at SUSL while strengthening backend architecture, Dockerized deployments, and security automation.
 
 ---
 
